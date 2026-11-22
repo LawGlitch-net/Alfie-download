@@ -10,7 +10,7 @@ Alfie is a tiny, powerful browser extension that turns your words into action. T
 
 **"Click the checkout button"** → Alfie finds it and clicks.  
 **"Fill out this form with my info"** → Alfie types everything in.  
-**"Show me all the clickable things on this page"** → Alfie highlights every button with a number.  
+**Alt+shift+M** → Alfie highlights every button with a keyboard shortcut.  
 **"Scroll down and find the price"** → Alfie reads the page and tells you what it found.  
 **[Speak into your mic] "Go to Amazon and search for headphones"** → Alfie does it — no typing needed.
 
