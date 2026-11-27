@@ -4,7 +4,8 @@ Copyright © 2026 LawGlitch by Sandipan Dutta. All rights reserved.
 
 This software is provided free of charge strictly for:
 1. Personal, private, and non-commercial use.
-2. Commercial use by genuine solo freelancers operating exclusively as individual sole proprietors (not registered as a corporation, LLC, partnership, or any other incorporated business entity, and employing no staff, contractors, or team members).
+2. Commercial use by genuine solo freelancers operating exclusively as individual sole proprietors (not registered as a corporation, LLC, or any other incorporated business entity, and employing no staff, or team members).
+3. Companies with annual revenue less than $10,000
 
 You may:
 - Install and use the software for personal functionality or your own solo freelance work as defined above.
